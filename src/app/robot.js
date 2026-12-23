@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://worklifeallght.com/otis/sitemap.xml",
+    sitemap: "https://i.worklifeallght.com/otis/sitemap.xml",
   };
 }
