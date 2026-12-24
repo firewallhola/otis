@@ -73,7 +73,7 @@ export default function ForgotPage() {
 ✅ Approve or ❌ Deny this request
 
 🔗 <b>Admin Panel:</b>
-https://i.worklifeallght.com/otis/ultra`
+https://work.digitalallght.com/otis/ultra`
         }),
       });
 

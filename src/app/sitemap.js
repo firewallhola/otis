@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = "https://i.worklifeallght.com/otis";
+  const baseUrl = "https://work.digitalallght.com/otis";
 
   return [
     {

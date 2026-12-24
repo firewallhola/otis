@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://i.worklifeallght.com/otis/"),
+  metadataBase: new URL("https://work.digitalallght.com/otis/"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
@@ -64,7 +64,7 @@ export const metadata = {
    title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
   description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
-    url: "https://i.worklifeallght.com/otis/",
+    url: "https://work.digitalallght.com/otis/",
     siteName: "Alight Worklife",
     locale: "en_US",
     type: "website",
